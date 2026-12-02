@@ -5,10 +5,10 @@
 For further reference, please consider the following sections:
 
 * [Official Apache Maven documentation](https://maven.apache.org/guides/index.html)
-* [Spring Boot Maven Plugin Reference Guide](https://docs.spring.io/spring-boot/4.1.2/maven-plugin)
-* [Create an OCI image](https://docs.spring.io/spring-boot/4.1.2/maven-plugin/build-image.html)
-* [Spring for Apache Kafka](https://docs.spring.io/spring-boot/4.1.2/reference/messaging/kafka.html)
-* [Spring Web](https://docs.spring.io/spring-boot/4.1.2/reference/web/servlet.html)
+* [Spring Boot Maven Plugin Reference Guide](https://docs.spring.io/spring-boot/4.2.0/maven-plugin)
+* [Create an OCI image](https://docs.spring.io/spring-boot/4.2.0/maven-plugin/build-image.html)
+* [Spring for Apache Kafka](https://docs.spring.io/spring-boot/4.2.0/reference/messaging/kafka.html)
+* [Spring Web](https://docs.spring.io/spring-boot/4.2.0/reference/web/servlet.html)
 
 ### Guides
 
